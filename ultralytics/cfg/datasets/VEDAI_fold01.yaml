@@ -1,0 +1,19 @@
+# VEDAI official fold01 split for plain YOLO baseline.
+# Uses visible images only and maps original VEDAI ids [1, 2, 4, 5, 7, 8, 9, 10, 11] to 9 classes.
+path: /root/autodl-tmp/COMO-expriment/Dataset/VEDAI/fold01
+train: visible/train
+val: visible/test
+test: visible/test
+multi: visible/visible
+label_root: labels
+
+names:
+  0: class_1
+  1: class_2
+  2: class_4
+  3: class_5
+  4: class_7
+  5: class_8
+  6: class_9
+  7: class_10
+  8: class_11

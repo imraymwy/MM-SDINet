@@ -1,0 +1,20 @@
+# VEDAI dual-modal vehicle dataset for COMO
+# Split generated from Vehicules512 with seed=42, train/test=80/20.
+# Categories are mapped to 9 classes from original VEDAI ids: [1, 2, 4, 5, 7, 8, 9, 10, 11]; original ids 23 and 31 are filtered.
+path: /root/autodl-tmp/COMO-expriment/Dataset/VEDAI
+train: visible/train
+val: visible/test
+test: visible/test
+multi: visible/infrared
+label_root: labels
+
+names:
+  0: class_1
+  1: class_2
+  2: class_4
+  3: class_5
+  4: class_7
+  5: class_8
+  6: class_9
+  7: class_10
+  8: class_11

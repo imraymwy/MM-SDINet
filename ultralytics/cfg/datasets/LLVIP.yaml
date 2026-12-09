@@ -1,0 +1,10 @@
+# LLVIP official pedestrian-detection split used by the COMO paper.
+# Paper: 12,025 train pairs, 3,463 test pairs, one pedestrian class.
+path: /root/autodl-tmp/COMO-expriment/Dataset/LLVIP
+train: visible/train
+val: visible/test
+test: visible/test
+multi: visible/infrared
+
+names:
+  0: pedestrian
